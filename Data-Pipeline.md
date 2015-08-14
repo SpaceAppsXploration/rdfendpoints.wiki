@@ -13,7 +13,7 @@
 3. JSON-LD translated from triples
 4. depending on usage:<br/>
 REST HYDRA exposing directly the JSON-LD<br/>
-Python objects created parsed from JSON-LD
+Python objects parsed from JSON-LD
 5. REST API, exposing interactions among objects to the front-end
 
 
