@@ -11,8 +11,9 @@
 1. Datastore
 2. N-TRIPLES retrieved from datastore
 3. JSON-LD translated from triples
-4. Python objects created from JSON-LD
-5. REST API, exposing interactions among objects to the application
+4.1 REST HYDRA exposing directly the JSON-LD
+4.2 Python objects created parsed from JSON-LD
+5. REST API, exposing interactions among objects to the front-end
 
 
 
