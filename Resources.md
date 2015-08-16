@@ -1,3 +1,4 @@
+* [Theory and history of Ontology](http://www.ontology.co/)
 * [Ontology terminology](http://ontology.buffalo.edu/bfo/Terminology_for_Ontologies.pdf)
 * [WordNet Web interfaces](http://wordnet.princeton.edu/wordnet/related-projects/)
 * [Ontology 101](http://ontolog.cim3.net/cgi-bin/wiki.pl?RecommendedReadingResource)
