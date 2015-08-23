@@ -14,3 +14,7 @@
 ```
 /ds?query=<everything that orbits the Sun but it's not a planet>
 ```
+
+## REST Hypermedia API
+
+* first [example of component](http://rdfendpoints.appspot.com/database/cots/0fe807f43f864419ac4dc32dd943903a)
