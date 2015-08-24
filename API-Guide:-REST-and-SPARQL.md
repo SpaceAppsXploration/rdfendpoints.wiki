@@ -12,7 +12,7 @@
 
 * Retrieve other bodies orbiting Sun
 ```
-/ds?query=<everything that orbits the Sun but it's not a planet>
+/ds?query=SELECT * WHERE{?s <http://ontology.projectchronos.eu/astronomy/orbiting> <http://ontology.projectchronos.eu/solarsystem/Sun>}
 ```
 
 ## REST Hypermedia API
