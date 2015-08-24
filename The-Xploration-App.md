@@ -1,4 +1,5 @@
 The App is build on three different stages:
+
 1. Informative stage: navigating the vocabularies with parsed texts and data, to choose a destination and a task
 1. Assembling stage: the user puzzles up the components to create his/her spacecraft
 1. Feedback stage: the user get feedback like ranking of his/her design, feasibility and external links and resources semantically related to the choices he/she made
