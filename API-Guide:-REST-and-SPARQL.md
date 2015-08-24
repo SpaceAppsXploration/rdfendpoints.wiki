@@ -17,4 +17,9 @@
 
 ## REST Hypermedia API
 
-* first [example of component](http://rdfendpoints.appspot.com/database/cots/0fe807f43f864419ac4dc32dd943903a)
+REST interface version 0.1 for components implemented! With some hypermedia flavour also (:
+
+Check these URLs:
+* entrypoint: http://rdfendpoints.appspot.com/database/cots/
+* by family: http://rdfendpoints.appspot.com/database/cots/Spacecraft_Detector
+* single: http://rdfendpoints.appspot.com/database/cots/2545522e7a064d71be00f048c30b6e74
