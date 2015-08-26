@@ -5,7 +5,7 @@ python uploadvocabularies.py http://localhost:8080/ds
 ```
 
 ### Upload components instances
-In the scripts/remote directory
+In the `scripts/remote` directory
 ```
 python uploadsubsytems.py 5
 ```
