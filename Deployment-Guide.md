@@ -1,5 +1,5 @@
 ### Upload Triples from RDFvocab to local datastore
-In the scripts/remote directory
+In the `scripts/remote` directory
 ```
 python uploadvocabularies.py http://localhost:8080/ds
 ```
