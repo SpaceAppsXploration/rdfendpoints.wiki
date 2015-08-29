@@ -7,4 +7,4 @@ We have four main parts to make Xploration working:
 * A [Javascript client](https://github.com/SpaceAppsXploration/xploration-client)
 
 
-View the [Infrastructure schema](https://drive.google.com/open?id=0Bw-yscyV4tJJdTlBOGRPeTZZSms)
+View the [Infrastructure schema](https://github.com/SpaceAppsXploration/rdfendpoints/blob/master/documentation/png/Infrastructure_schema.png)
