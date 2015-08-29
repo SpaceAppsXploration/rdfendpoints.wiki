@@ -1,10 +1,10 @@
-### Upload Triples from RDFvocab to local datastore
+### Upload Triples from RDF vocabularies repoisitory to your local datastore
 In the `scripts/remote` directory
 ```
 python uploadvocabularies.py http://localhost:8080/ds
 ```
 
-### Upload components instances
+### Generate and Upload components instances
 In the `scripts/remote` directory
 ```
 python uploadsubsytems.py 5
