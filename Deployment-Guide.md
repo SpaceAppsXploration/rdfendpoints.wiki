@@ -1,4 +1,4 @@
-### Upload Triples from RDF vocabularies repoisitory to your local datastore
+### Upload Triples from RDF vocabularies repository to your local datastore
 In the `scripts/remote` directory
 ```
 python uploadvocabularies.py http://localhost:8080/ds
