@@ -1,6 +1,6 @@
 The triples store (GraphShard) works on Google Datastore NDB and RDF-lib.
 
-## Entities in the triples store
+## Entities in the GraphShard
 
 ### RDF vocabularies 
 all the vocabularies served by the [ontology server](http://ontology.projectchronos.eu/)
