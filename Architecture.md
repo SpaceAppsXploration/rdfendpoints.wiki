@@ -1,4 +1,4 @@
-We have four main parts to make Xploration working:
+We have four main parts to make Service working from data to end-user:
 
 * Linked Data as RDF vocabularies, served by the [ontologies](https://github.com/SpaceAppsXploration/ontologies) repository
 * A [SPARQL endpoint](https://github.com/SpaceAppsXploration/rdfendpoints)
