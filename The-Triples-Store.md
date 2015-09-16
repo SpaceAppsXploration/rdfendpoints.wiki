@@ -6,7 +6,7 @@ The triples store (GraphShard) works on Google Datastore NDB and RDF-lib.
 - WebResources: the urls of webpages stored in the app are also dumped in the GraphShard as [chronos:webresource](http://ontology.projectchronos.eu/chronos/webresource):
 ```
 {
-    "@id": "http://hypermedia.projectchronos.eu/data/web/webreosurce/<key>",
+    "@id": "http://hypermedia.projectchronos.eu/data/web/webresource/<key>",
     "@type": "chronos:webresource"
 }
 ```
