@@ -19,3 +19,6 @@ The Hypermedia server API serves N3 formatted representation of the resource.
 }
 ```
 The Hypermedia server API serves N3 formatted representation of the Concept.   
+
+### The GraphShard
+![GraphShard](https://github.com/SpaceAppsXploration/rdfendpoints/blob/master/documentation/png/GraphShard.png)
