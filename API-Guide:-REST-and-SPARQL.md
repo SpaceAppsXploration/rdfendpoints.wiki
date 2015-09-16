@@ -26,6 +26,7 @@ Check these URLs:
 
 ## REST Hypermedia API
 * entrypoint: http://hypermedia.projectchronos.eu/hypermedia/spacecraft/
+* EXPERIMENTAL: http://mild-ql.appspot.com/
 
 ## Taxonomy API
 * entrypoint: http://taxonomy.projectchronos.eu
