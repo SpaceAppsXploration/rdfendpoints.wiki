@@ -8,6 +8,7 @@ All the RDF entities described in the vocabularies served by the [ontology serve
 ### WebResources 
 The urls of webpages stored by the [rdfendpoints crawler](https://github.com/SpaceAppsXploration/rdfendpoints) are also dumped in the GraphShard as entitities of `rdfs:type` > [chronos:webresource](http://ontology.projectchronos.eu/chronos/webresource):
 ```
+GET /data/webresource/<key>
 {
     "@id": "http://hypermedia.projectchronos.eu/data/web/webresource/<key>",
     "@type": "chronos:webresource"
@@ -17,6 +18,7 @@ The Hypermedia server API serves N3 formatted representation of the resource.
 ### Concepts 
 The Technical Information concepts in the [taxonomy](http://taxonomy.projectchronos.eu/concepts/c/) are dumped in the GraphShard:
 ```
+GET /data/concept/<label>
 {
     "@id": "http://hypermedia.projectchronos.eu/data/web/concept/<label>",
     "@type": "chronos:concept"
