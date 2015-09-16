@@ -11,10 +11,10 @@ The urls of webpages stored by the [rdfendpoints crawler](https://github.com/Spa
 GET /data/webresource/<key>
 {
     "@id": "http://hypermedia.projectchronos.eu/data/web/webresource/<key>",
-    "@type": "chronos:webresource"
+    "@type": ["chronos:webresource", "schema:Article"]
 }
 ```
-The Hypermedia server API serves N3 formatted representation of the resource.  
+The Hypermedia server API serves N3 formatted representation of the resource. Resource can be of `@type` > "schema:Article" for feeds or "schema:SocialMediaPosting" for tweets or "schema:MediaObject"
 ### Concepts 
 The Technical Information concepts in the [taxonomy](http://taxonomy.projectchronos.eu/concepts/c/) are dumped in the GraphShard:
 ```
