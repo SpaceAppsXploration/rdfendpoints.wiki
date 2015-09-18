@@ -9,3 +9,4 @@ Already Done:
 To be done:
 * Dump all the crawled information into a graphDB (GraphShard)
 * Create a REST API to serve subsets of the graph
+* Optimize and refactor the existing server ([rdfendpoints](https://github.com/SpaceAppsXploration/rdfendpoints))
