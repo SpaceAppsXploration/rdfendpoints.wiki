@@ -15,21 +15,35 @@ hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE { ?satellites <http://o
 hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE{?s <http://ontology.projectchronos.eu/astronomy/orbiting> <http://ontology.projectchronos.eu/solarsystem/Sun>.?s a ?type .FILTER (?type != <http://ontology.projectchronos.eu/astronomy/Planet>)}
 ```
 
-## REST API
+## REST APIs
 
-REST interface version 0.1 for components implemented! With some hypermedia flavour also (:
+### Articles API
+REST interface version 0.3 to serve crawled articles and tweets, all the articles are indexed by the semantic third party API (TagMe API):
+
+* JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
+* HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
+
+### Components API 
+REST interface version 0.1 for components implemented! With some hypermedia flavor also (:
 
 Check these URLs:
 * entrypoint: http://hypermedia.projectchronos.eu/database/cots/
 * by family: http://hypermedia.projectchronos.eu/database/cots/Spacecraft_Detector
 * single: http://hypermedia.projectchronos.eu/database/cots/2545522e7a064d71be00f048c30b6e74
 
-## REST Hypermedia API
+#### experimental version
+* an experiment of swagger documented API at http://mild-ql.appspot.com , the repo [here](https://github.com/Mec-iS/mild-QL)
+
+
+### REST Hypermedia API
 * entrypoint: http://hypermedia.projectchronos.eu/hypermedia/spacecraft/
 * EXPERIMENTAL: http://mild-ql.appspot.com/
 
-## Taxonomy API
+### Taxonomy API
 * entrypoint: http://taxonomy.projectchronos.eu
 * taxonomy: http://taxonomy.projectchronos.eu/concepts/
 * space resources: http://taxonomy.projectchronos.eu/space/
 * space sensors: http://taxonomy.projectchronos.eu/sensors/
+
+### Graph API
+* to be implemented
