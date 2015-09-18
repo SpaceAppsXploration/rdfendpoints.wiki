@@ -10,3 +10,6 @@
 * Dump all the crawled information into a graphDB (GraphShard)
 * Create a REST API to serve subsets of the graph
 * Optimize and refactor the existing server ([rdfendpoints](https://github.com/SpaceAppsXploration/rdfendpoints))
+
+
+@Mec-iS is also trying to do something with Python and graphQL, see [mild-QL](https://github.com/Mec-iS/mild-QL)
