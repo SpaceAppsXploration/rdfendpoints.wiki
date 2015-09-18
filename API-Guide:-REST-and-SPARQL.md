@@ -1,18 +1,18 @@
-## REST APIs
+# REST APIs
 
-### Articles API
+## Articles API
 REST interface version 0.3 to serve crawled articles and tweets, all the articles are indexed by the semantic third party API (TagMe API):
 
 * JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
 * HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
 
-### RDF/N3 APIs
+## RDF/N3 APIs
 The Web resources stored in the datastore and the entities in the Taxonomy need to be served also as NTRIPLES (see [The GraphShard](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Triples-Store#the-graphshard)):
 
 * example from WebResource model: http://hypermedia.projectchronos.eu/data/webresource/4504628272037888
 * example from Taxonomy concept: http://hypermedia.projectchronos.eu/data/concept/infrared+telescopes
 
-### Components API 
+## Components API 
 REST interface version 0.1 for components implemented! With some hypermedia flavor also (:
 
 Check these URLs:
@@ -24,19 +24,21 @@ Check these URLs:
 * an experiment of swagger documented API at http://mild-ql.appspot.com , the repo [here](https://github.com/Mec-iS/mild-QL)
 
 
-### REST Hypermedia API
+#### Hypermedia API
 * entrypoint: http://hypermedia.projectchronos.eu/hypermedia/spacecraft/
 
-### Taxonomy API
+## Taxonomy API
 * entrypoint: http://taxonomy.projectchronos.eu
-* taxonomy: http://taxonomy.projectchronos.eu/concepts/
+* Taxonomy: http://taxonomy.projectchronos.eu/concepts/
 * space resources: http://taxonomy.projectchronos.eu/space/
 * space sensors: http://taxonomy.projectchronos.eu/sensors/
 
-### Graph API
+## Graph API
 * to be implemented
 
-## SPARQL API
+***
+
+# SPARQL API
 
 * Retrieve all the planets:
 ```
