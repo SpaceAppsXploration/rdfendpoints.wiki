@@ -1,20 +1,3 @@
-## SPARQL API
-
-* Retrieve all the planets:
-```
-hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE { ?planet <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://ontology.projectchronos.eu/astronomy/Planet>. } 
-```
-
-* Retrieve all the planetary bodies (satellites)
-```
-hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE { ?satellites <http://ontology.projectchronos.eu/astronomy/orbitsPlanet> ?planet} 
-```
-
-* Retrieve other bodies orbiting Sun
-```
-hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE{?s <http://ontology.projectchronos.eu/astronomy/orbiting> <http://ontology.projectchronos.eu/solarsystem/Sun>.?s a ?type .FILTER (?type != <http://ontology.projectchronos.eu/astronomy/Planet>)}
-```
-
 ## REST APIs
 
 ### Articles API
@@ -47,3 +30,20 @@ Check these URLs:
 
 ### Graph API
 * to be implemented
+
+## SPARQL API
+
+* Retrieve all the planets:
+```
+hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE { ?planet <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://ontology.projectchronos.eu/astronomy/Planet>. } 
+```
+
+* Retrieve all the planetary bodies (satellites)
+```
+hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE { ?satellites <http://ontology.projectchronos.eu/astronomy/orbitsPlanet> ?planet} 
+```
+
+* Retrieve other bodies orbiting Sun
+```
+hypermedia.projectchronos.eu/sparql?query=SELECT * WHERE{?s <http://ontology.projectchronos.eu/astronomy/orbiting> <http://ontology.projectchronos.eu/solarsystem/Sun>.?s a ?type .FILTER (?type != <http://ontology.projectchronos.eu/astronomy/Planet>)}
+```
