@@ -6,6 +6,7 @@
 * REST approach to Web APIs
 * Javascript MVC
 * Data-visualization in the browser with SVG: P5 and D3 Javascript Libraries
+* Cutting edge experience design
 
 ## Back-end
 
