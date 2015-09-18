@@ -9,7 +9,7 @@
 
 ## Back-end
 
-* [Architecture](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Architecture): How the four server interact
+* [Architecture](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Architecture): How the four servers interact
 * [SPARQL and REST guide](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/API-Guide:-REST-and-SPARQL): The core of the Project, APIs
 * [The Triples Store](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Triples-Store): The graphDB (GraphShard)
 * [Deployment guide](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Deployment-Guide): Some command line stuff
