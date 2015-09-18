@@ -1,4 +1,13 @@
-This is Project Chronos' basic documentation:
+This is Project Chronos' basic documentation.
+
+Project Chronos is based on some technological standards and tecniques:
+* W3C Resource Description Framework (RDF)
+* RDF formats: Ntriples, JSON-LD, RDF-XML
+* Triple Store (aka graphDB)
+* Python (Web servers, RDF-lib, NLP toolkit)
+* REST approach to Web APIs
+* Javascript MVC
+* Data-visualization in the browser with SVG
 
 ## Back-end
 
