@@ -6,6 +6,39 @@ REST interface version 0.3 to serve crawled articles and tweets, all the article
 * JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
 * HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
 
+#### Example
+```
+GET /visualize/articles/?api=true
+{
+    "articles": [
+        {
+            "title": "Materials, structure and stages / Launcher Technology / Launchers ...",
+            "url": "http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages",
+            "abstract": "composite structures; friction stir welding; improvements in stage "            
+			"keywords_url": "http://hypermedia.projectchronos.eu/visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages",
+            "stored": "2015-09-01T17:07:55",
+            "published": null
+        },
+        ...
+     ]
+     "next": "http://hypermedia.projectchronos.eu/visualize/articles/?api=true&bookmark=CjISLGoQZX5jaHJvbm9zdHJpcGxlc3IYCxILV2ViUmVzb3VyY2UYgICAgKvLgQgMGAAgAA=="
+}
+```
+Main properties are: 
+* `title`: title of the article
+* `url`: url of the article
+* `abstract`: abstract (if present, else "" void string)
+* `keywords_url`: (url to the array of keywords connected to this article)
+* `stored`: (datetime of storage)
+* `published`: (datetime of publishing, else null)
+
+The `next` property is the link to the next page.
+
+NOTE: 
+* entries with no abstract nor title are media and links
+* entries with no title are tweets
+* the rest are articles
+
 ## RDF/N3 APIs
 The Web resources stored in the datastore and the entities in the Taxonomy need to be served also as NTRIPLES (see [The GraphShard](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Triples-Store#the-graphshard)):
 
