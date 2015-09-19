@@ -1,7 +1,7 @@
 # REST APIs
 
 ## Articles API
-See the dedicated page
+See the [dedicated page](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API)
 
 ## RDF/N3 APIs
 The Web resources stored in the datastore and the entities in the Taxonomy need to be served also as NTRIPLES (see [The GraphShard](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Triples-Store#the-graphshard)):
