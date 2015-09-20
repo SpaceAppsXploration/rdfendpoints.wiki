@@ -3,7 +3,7 @@ REST interface version 0.3 to serve crawled articles and tweets, all the article
 * JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
 * HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
 
-#### Example
+#### Example of paged articles
 ```
 GET /visualize/articles/?api=true
 {
@@ -20,6 +20,14 @@ GET /visualize/articles/?api=true
      ]
      "next": "http://hypermedia.projectchronos.eu/visualize/articles/?api=true&bookmark=CjISLGoQZX5jaHJvbm9zdHJpcGxlc3IYCxILV2ViUmVzb3VyY2UYgICAgKvLgQgMGAAgAA=="
 }
+```
+
+#### Example of keywords related to an article
+
+```
+GET /visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
+
+["friction stir welding"]
 ```
 Main properties are: 
 * `title`: title of the article
