@@ -44,15 +44,15 @@ GET /articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher
 
 ["friction stir welding"]
 ```
-To get the keywords related to that object.
+to get the keywords related to that object.
 
-NOTE: 
+#### Notes 
 * entries with no abstract nor title are media or links
 * entries with an id (integer) as title are tweets, content of the tweet is in abstract
 * the rest are plain articles as in the example
 
 #### API Description: YAML file
-Swagger.io documentation (see [specs](http://swagger.io/specification))
+Swagger.io documentation (see [specs of Swagger](http://swagger.io/specification))
 ```
 swagger: '2.0'
 info:
