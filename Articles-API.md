@@ -27,7 +27,7 @@ In the JSON structure, high level properties:
 * `articles`: the list of the articles/tweets/media/links, each element is an *Article object*
 * `next`: the link to the next page of 25 articles
 
-Properties in the *Article object*: 
+Properties in any *Article object*: 
 * `title`: title of the article
 * `url`: url of the article
 * `abstract`: abstract (if present, else "" void string)
