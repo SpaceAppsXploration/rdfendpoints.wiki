@@ -23,7 +23,7 @@ GET /visualize/articles/?api=true
 ```
 
 #### Example of keywords related to an article
-
+Follow the `keywords_url` property:
 ```
 GET /visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
 
