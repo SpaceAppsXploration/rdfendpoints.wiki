@@ -46,9 +46,59 @@ GET /articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher
 ```
 To get the keywords related to that object.
 
-
-
 NOTE: 
 * entries with no abstract nor title are media or links
 * entries with an id (integer) as title are tweets, content of the tweet is in abstract
 * the rest are plain articles as in the example
+
+#### API Description: YAML file
+Swagger.io documentation
+```
+swagger: '2.0'
+info:
+  title: Articles API
+  description: A REST service that provides space-related blog articles, indexed by keywords
+  version: 0.3.0
+host: hypermedia.projectchronos.eu
+schemes:
+  - http
+basePath: /
+produces:
+  - application/json
+paths:
+  /articles/:
+    get:
+      summary: An array of Article objects and pagination
+      description: |
+        The Articles endpoint returns a JSON object containing 
+        an array of 'articles' and a 'next' property for pagination.
+      parameters:
+        - name: api
+          in: query
+          description: defines the output format, if true the format is JSON
+          required: true
+          type: boolean
+        - name: bookmark
+          in: query
+          description: defines pagination, see the 'next' property in the higher level of the data structure
+          required: false
+          type: string
+        - name: url
+          in: query
+          description: if 'url' is set, the keywords related to that url are provided instead of the articles
+          required: false
+          type: string
+      tags:
+        - Articles
+      responses:
+        '200':
+          description: An array of 'articles' and a link to pagination ('next')
+          schema:
+            type: object
+            items:
+              $ref: '#/definitions/Articles'
+        default:
+          description: Unexpected error
+          schema:
+            $ref: '#/definitions/Error'
+```
