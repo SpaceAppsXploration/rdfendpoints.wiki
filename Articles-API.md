@@ -26,12 +26,12 @@ Main properties are:
 * `url`: url of the article
 * `abstract`: abstract (if present, else "" void string)
 * `keywords_url`: (url to the array of keywords connected to this article)
-* `stored`: (datetime of storage)
-* `published`: (datetime of publishing, else null)
+* `stored`: (date-time of storage)
+* `published`: (date-time of publishing, else null)
 
-The `next` property is the link to the next page.
+The `next` property is the link to the next page (each page 25 articles).
 
 NOTE: 
 * entries with no abstract nor title are media and links
-* entries with no title are tweets
-* the rest are articles
+* entries with an id (integer) as title are tweets, content of the tweet is in abstract
+* the rest are plain articles as in the example
