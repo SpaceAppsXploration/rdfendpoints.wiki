@@ -7,7 +7,7 @@ REST interface version 0.3 to serve paged articles tweets and media. All the art
 
 #### Example of paged articles
 ```
-GET /visualize/articles/?api=true
+GET /articles/?api=true
 {
     "articles": [
         {
@@ -40,7 +40,7 @@ The `next` property is the link to the next page (each page 25 articles).
 #### Example of keywords related to an article
 Follow the `keywords_url` property in any *Article object*:
 ```
-GET /visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
+GET /articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
 
 ["friction stir welding"]
 ```
