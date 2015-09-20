@@ -1,4 +1,6 @@
-REST interface version 0.3 to serve crawled articles and tweets, all the articles are indexed by the semantic third party API. Keywords are taken from NASA-STI Subject and Category Guides:
+REST interface version 0.3 to serve paged articles tweets and media. All the articles are indexed by keywords. Keywords are taken from NASA-STI Subject and Category Guides.
+
+#### Urls
 
 * JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
 * HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
