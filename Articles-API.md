@@ -21,15 +21,11 @@ GET /visualize/articles/?api=true
      "next": "http://hypermedia.projectchronos.eu/visualize/articles/?api=true&bookmark=CjISLGoQZX5jaHJvbm9zdHJpcGxlc3IYCxILV2ViUmVzb3VyY2UYgICAgKvLgQgMGAAgAA=="
 }
 ```
+In the JSON structure, high level properties:
+* `articles`: the list of the articles/tweets/media/links, each element is an *Article object*
+* `next`: the link to the next page of 25 articles
 
-#### Example of keywords related to an article
-Follow the `keywords_url` property:
-```
-GET /visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
-
-["friction stir welding"]
-```
-Main properties are: 
+Properties in the *Article object*: 
 * `title`: title of the article
 * `url`: url of the article
 * `abstract`: abstract (if present, else "" void string)
@@ -38,6 +34,17 @@ Main properties are:
 * `published`: (date-time of publishing, else null)
 
 The `next` property is the link to the next page (each page 25 articles).
+
+#### Example of keywords related to an article
+Follow the `keywords_url` property in any *Article object*:
+```
+GET /visualize/articles/?api=true&url=http://www.esa.int/Our_Activities/Launchers/Launcher_Technology/Materials_structure_and_stages
+
+["friction stir welding"]
+```
+To get the keywords related to that object.
+
+
 
 NOTE: 
 * entries with no abstract nor title are media and links
