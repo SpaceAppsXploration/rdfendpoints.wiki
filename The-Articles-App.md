@@ -1,4 +1,4 @@
-The Articles app is a Browser and Android app to let users read and search the Web Resources stored in the Google datastore.
+The Articles app is a Browser and Android app to let users read and search the Web Resources stored in the Google datastore. In this way the user can read and explore articles and media using a tagging system based on technical keywords.
 
 * Android app: it's a [native Android app](https://github.com/SpaceAppsXploration/android-xpreader)
 * Browser app: it's a [BackBoneJS app](https://github.com/SpaceAppsXploration/xploration-client)
