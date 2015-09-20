@@ -24,7 +24,7 @@ GET /visualize/articles/?api=true
 }
 ```
 In the JSON structure, high level properties:
-* `articles`: the list of the articles/tweets/media/links, each element is an *Article object*
+* `articles`: the array of the articles/tweets/media/links, each element is an *Article object*
 * `next`: the link to the next page of 25 articles
 
 Properties in any *Article object*: 
