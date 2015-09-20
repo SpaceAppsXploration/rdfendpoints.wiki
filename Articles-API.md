@@ -2,8 +2,8 @@ REST interface version 0.3 to serve paged articles tweets and media. All the art
 
 #### Urls
 
-* JSON API: http://hypermedia.projectchronos.eu/visualize/articles/?api=true
-* HTML page: http://hypermedia.projectchronos.eu/visualize/articles/
+* JSON API: http://hypermedia.projectchronos.eu/articles/?api=true
+* HTML page: http://hypermedia.projectchronos.eu/articles/
 
 #### Example of paged articles
 ```
