@@ -33,7 +33,7 @@ Properties in any *Article object*:
 * `abstract`: abstract (if present, else `""` void string)
 * `keywords_url`: url to the array of keywords connected to this *Article object*, `[]` if no keyword
 * `stored`: date-time of storage, `ISO 8601` format
-* `published`: date-time of publishing `ISO 8601` format, else null
+* `published`: date-time of publishing `ISO 8601` format, else `null`
 
 The `next` property is the link to the next page (each page 25 articles).
 
