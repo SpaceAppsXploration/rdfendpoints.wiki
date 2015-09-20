@@ -52,7 +52,7 @@ NOTE:
 * the rest are plain articles as in the example
 
 #### API Description: YAML file
-Swagger.io documentation
+Swagger.io documentation (see [specs](http://swagger.io/specification))
 ```
 swagger: '2.0'
 info:
