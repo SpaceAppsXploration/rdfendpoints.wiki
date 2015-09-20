@@ -21,11 +21,8 @@ Both apps relies on the [Articles JSON API](https://github.com/SpaceAppsXplorati
 #### Phase Two:
 * Improve the interaction and graphic experience with dynamic SVG (p5js.org and d3js.org)
 
-@Jason-Cooke pushed the initial commit. 
-Let's discuss in here about what we want to realize. 
-
 EDITED: 
-Basically user should:
+Basically, the user should:
 * read the articles' headlines, with possibility to click the url in there, and see the related keywords (25 articles at time/per page)
 * search for keyword (with an autocompletion search field?) in different pages
 * search for words in the headlines or abstract (only for the 25 visualized articles in the page)
