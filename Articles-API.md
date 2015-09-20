@@ -49,6 +49,6 @@ To get the keywords related to that object.
 
 
 NOTE: 
-* entries with no abstract nor title are media and links
+* entries with no abstract nor title are media or links
 * entries with an id (integer) as title are tweets, content of the tweet is in abstract
 * the rest are plain articles as in the example
