@@ -102,3 +102,6 @@ paths:
           schema:
             $ref: '#/definitions/Error'
 ```
+
+#### TO-DO
+* Implement ancestorship: in the datastore tweets and articles can have links and media as children, but for now the API doesnt express ancestorship. 
