@@ -125,8 +125,8 @@ First prototype of the app should be implemented using this version.
 Endpoint for searching by keyword
 
 ##### Version 0.5
-_EDITED:_ Add ancestorship (media and links children of articles)
-_EDITED:_ Add endpoint to fetch a single article 
+_EDITED:_ Add ancestorship (media and links children of articles)<br/>
+_EDITED:_ Add endpoint to fetch a single article<br/> 
 Improved pagination
 
 ##### Version 0.6
