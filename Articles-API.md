@@ -113,4 +113,21 @@ In general the API was not designed for a 'traditional' way of consumption, but 
 
 
 #### TO-DO
-* Implement ancestorship: in the datastore tweets and articles can have links and media as children, but for now the API doesnt express ancestorship. 
+
+#### Version 0.3
+Actual version, single endpoint: 
+* returns `articles` array 
+* and `keywords` using the `url` parameter.
+* the API doesn't express ancestorship
+First prototype of the app should be implemented using this version. 
+
+#### Version 0.4
+Endpoint for searching by keyword
+
+#### Version 0.5
+_EDITED:_ Add ancestorship (media and links children of articles)
+_EDITED:_ Add endpoint to fetch a single article 
+Improved pagination
+
+#### Version 0.6
+Sorting
