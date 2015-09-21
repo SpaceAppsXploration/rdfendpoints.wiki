@@ -28,3 +28,16 @@ The Hypermedia server API serves N3 formatted representation of the Concept and 
 
 ### The GraphShard
 ![GraphShard](https://github.com/SpaceAppsXploration/rdfendpoints/blob/master/documentation/png/GraphShard.png)
+
+### Notes on Implementation
+
+As a rule of thumb, it's advisable to separate data updated by different processes into separate graphs. In this project, keeping vocabulary, concepts (keywords) and crawled content in 3 separate graphs will make it easier to update each. In particular, this allows us to update e.g. the concept graph either by deleting the old one and downloading a new one, or downloading a new one then "switching" to that by changing a reference name. Neither of these would be simple if all data was in the same graph.
+
+RDF (and rdflib) does have a concept of "subgraphs" implemented through the use of "quadruples" but some triple stores or other libraries do not support it (or implement it consistently), so sticking to triples leaves us with more freedom to add libraries in the future.
+
+To access (not write) to 3 graphs in a single operation, rdflib provides the class ```ReadOnlyGraphAggregate```. This basically provides looping over the graphs, e.g.
+```
+combined_graph = rdflib.graph.ReadOnlyGraphAggregate(vocab_graph, concept_graph, crawled_graph)
+for (p, o) in combined_graph.predicate_objects(my_uri_ref):
+    do_stuff(p, o)
+```
