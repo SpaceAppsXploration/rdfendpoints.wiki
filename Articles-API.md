@@ -103,5 +103,14 @@ paths:
             $ref: '#/definitions/Error'
 ```
 
+#### Design Notes
+
+_HATEOAS:_ The API was designed to have a [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS) (hypermedia) approach.
+Speaking easy: the client can find links inside the JSON objects and follow them to reach new view/endpoints of the API; the JSON not only carries chunks of information about what the client requested, but carries also pointers (urls) to connected resources.
+The resources are not mapped 1-to-1 (one object in the db - one view) and a single endpoint can lead to different views.(in our case the /articles/ endpoint provides the articles and the keywords, by letting the user follow a link). In this way the client can 'follow a path' visiting consecutive urls it finds in the responses.
+This implies that the client doesn't strictly knows all the endpoints since the beginning, but it can find them exploring the properties in the response.
+In general the API was not designed for a 'traditional' way of consumption, but to let the navigation of the information to be more dynamical than just calling urls and receiving a response, but using the urls in the response (this approach is heavily used in the GH API for example, where you can find links to different endpoints in the same response) as hyperlinks.
+
+
 #### TO-DO
 * Implement ancestorship: in the datastore tweets and articles can have links and media as children, but for now the API doesnt express ancestorship. 
