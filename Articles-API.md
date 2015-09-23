@@ -60,6 +60,11 @@ In the JSON structure, high level properties:
 * `url`: the url of the the indexed resource
 * `uuid`: the id of the indexed resource
 
+Properties of each *Keyword object* in the 'keywords' array:
+* `value`: the string representing the keyword
+* `slug`: the string slugified (+ instead of whitespaces, keywords can contain only letters, whitespaces and rounded parenthesis)
+* `similar_urls`: link to other resources having the same keyword associated
+
 #### Notes 
 * entries with no abstract nor title are media or links
 * entries with an id (integer) as title are tweets, content of the tweet is in abstract
