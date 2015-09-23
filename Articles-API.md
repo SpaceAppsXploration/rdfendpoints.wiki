@@ -2,7 +2,13 @@ REST interface version 0.4 to serve paged articles tweets and media. All the art
 
 #### Urls
 
-* JSON API: http://hypermedia.projectchronos.eu/articles/v04/
+**Articles Endpoint:** 
+* url: http://hypermedia.projectchronos.eu/articles/v04/
+* parameter: `?url` > a url (resource) from which to retrieve the related keywords
+
+**Keywords Endpoint:** 
+* url: http://hypermedia.projectchronos.eu/articles/v04/keywords
+* parameter: `?keyword` > a keyword from which to retrieve the related articles
 
 #### Example of paged articles
 ```
@@ -84,7 +90,7 @@ Old version, single endpoint:
 
 ##### Version 0.4
 Actual version:
-Endpoint for searching by keyword added to v0.3
+* Endpoint for searching by keyword added to v0.3
 
 ##### Version 0.5
 _EDITED:_ Add ancestorship (media and links children of articles)<br/>
