@@ -1,3 +1,5 @@
+This version is the old one, see [version 0.4](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API)
+
 REST interface version 0.3 to serve paged articles tweets and media. All the articles are indexed by keywords. Keywords are taken from NASA-STI Subject and Category Guides.
 
 #### Urls
