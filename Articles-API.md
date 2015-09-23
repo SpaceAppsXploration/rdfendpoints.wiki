@@ -3,3 +3,89 @@ REST interface version 0.4 to serve paged articles tweets and media. All the art
 #### Urls
 
 * JSON API: http://hypermedia.projectchronos.eu/articles/v04/
+
+#### Example of paged articles
+```
+GET /articles/v04/
+
+{
+    "articles": [
+    {
+    "title": "Pushing the limits of lensless imaging",
+    "url": "http://phys.org/news/2015-09-limits-lensless-imaging.html",
+    "abstract": "Using ultrafast beams of extreme ultraviolet light streaming at a 100,000 times a second, researchers from the Friedrich Schiller University Jena, Germany, have pushed the boundaries of a well-established imaging technique. Not only did they make the highest resolution images ever achieved with this method at a given wavelength, they also created images fast enough to be used in real time. Their new approach could be used to study everything from semiconductor chips to cancer cells.",
+    "keywords_url": "http://hypermedia.projectchronos.eu/articles/v04/?url=http://phys.org/news/2015-09-limits-lensless-imaging.html",
+    "stored": "2015-09-21T22:02:01",
+    "published": "2015-09-21T20:27:45"
+    },
+    ...
+    ],
+    "next": "http://hypermedia.projectchronos.eu/articles/v04/?bookmark=CjISLGoQZX5jaHJvbm9zdHJpcGxlc3IYCxILV2ViUmVzb3VyY2UYgICAgK-8gQgMGAAgAA=="
+}
+
+```
+In the JSON structure, high level properties:
+* `articles`: the array of the articles/tweets/media/links, each element is an *Article object*
+* `next`: the link to the next page of 25 articles
+
+Properties of each *Article object* in the 'articles' array: 
+* `title`: title of the article
+* `url`: url to the article
+* `abstract`: abstract (if present, else `""` void string)
+* `keywords_url`: url to the array of keywords connected to this *Article object*, `[]` if no keyword
+* `stored`: string for date-time of storage, `ISO 8601` format
+* `published`: string for date-time of publishing `ISO 8601` format, else `null`
+
+The `next` property is the link to the next page (each page 25 articles).
+
+#### Example of keywords related to an article
+Follow the `keywords_url` property in any *Article object*:
+```
+GET /articles/v04/?url=http://phys.org/news/2015-09-limits-lensless-imaging.html"
+{
+    "keywords": [
+        {
+            "similar_urls": "http://hypermedia.projectchronos.eu/articles/v04/keywords?keyword=ultraviolet radiation (space)",
+            "slug": "ultraviolet+radiation+(space)",
+            "value": "ultraviolet radiation (space)"
+        }
+    ],
+    "url": "http://phys.org/news/2015-09-limits-lensless-imaging.html",
+    "uuid": 1423523452382345
+}
+```
+to get an object containing the keywords related to a given url.
+In the JSON structure, high level properties:
+* `keywords`: the array of keywords related to the given *Article object*
+* `url`: the url of the the indexed resource
+* `uuid`: the id of the indexed resource
+
+#### Notes 
+* entries with no abstract nor title are media or links
+* entries with an id (integer) as title are tweets, content of the tweet is in abstract
+* the rest are plain articles as in the example
+
+#### API Description: YAML file
+Swagger.io documentation (see [specs of Swagger](http://swagger.io/specification))
+
+---to be added---
+
+#### TO-DO
+
+##### Version 0.3
+Old version, single endpoint: 
+* returns `articles` array 
+* and `keywords` using the `url` parameter.
+
+##### Version 0.4
+Actual version:
+Endpoint for searching by keyword added to v0.3
+
+##### Version 0.5
+_EDITED:_ Add ancestorship (media and links children of articles)<br/>
+_EDITED:_ Add endpoint to fetch a single article<br/> 
+Improved pagination
+Use id instead of urls
+
+##### Version 0.6
+Sorting
