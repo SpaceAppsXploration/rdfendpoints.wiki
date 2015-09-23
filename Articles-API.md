@@ -53,7 +53,7 @@ GET /articles/v04/?url=http://phys.org/news/2015-09-limits-lensless-imaging.html
 {
     "keywords": [
         {
-            "similar_urls": "http://hypermedia.projectchronos.eu/articles/v04/keywords?keyword=ultraviolet radiation (space)",
+            "related_urls": "http://hypermedia.projectchronos.eu/articles/v04/keywords?keyword=ultraviolet radiation (space)",
             "slug": "ultraviolet+radiation+(space)",
             "value": "ultraviolet radiation (space)"
         }
@@ -71,7 +71,7 @@ In the JSON structure, high level properties:
 Properties of each *Keyword object* in the 'keywords' array:
 * `value`: the string representing the keyword
 * `slug`: the string slugified (+ instead of whitespaces, keywords can contain only letters, whitespaces and rounded parenthesis)
-* `similar_urls`: link to other resources having the same keyword associated
+* `related_urls`: link to other resources having the same keyword associated
 
 #### Notes 
 * entries with no abstract nor title are media or links
