@@ -2,11 +2,13 @@ REST interface **version 0.4** to serve paged articles tweets and media. All the
 
 #### Urls
 
-**Articles Endpoint:** 
+**Articles Endpoint:**
+* returns a object containing articles (web resources) 
 * url: http://hypermedia.projectchronos.eu/articles/v04/
 * parameter: `?url` > a url (resource) from which to retrieve the related keywords
 
-**Keywords Endpoint:** 
+**Keywords Endpoint:**
+* returns a object containing keywords realted to a given web resource 
 * url: http://hypermedia.projectchronos.eu/articles/v04/keywords
 * parameter: `?keyword` > a keyword from which to retrieve the related articles
 
