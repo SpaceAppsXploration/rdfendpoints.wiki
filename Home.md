@@ -18,5 +18,5 @@
 * [State of the back-end](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/State-of-the-backend): Advancing in deployment
 
 ## Front-end
-* [The Xploration App](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Xploration-App): The game-app
-* [The Articles App](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Articles-App): The newsreader-app
+* [The **Xploration** App](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Xploration-App): The game-app
+* [The Articles App](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/The-Articles-App): The newsreader-app (aka **xpreader**)
