@@ -44,6 +44,7 @@ Properties of each *Article object* in the 'articles' array:
 * `keywords_url`: url to the array of keywords connected to this *Article object*, `[]` if no keyword
 * `stored`: string for date-time of storage, `ISO 8601` format
 * `published`: string for date-time of publishing `ISO 8601` format, else `null`
+* `uuid`: the id of the indexed resource
 
 The `next` property is the link to the next page (each page 25 articles).
 
@@ -63,7 +64,7 @@ GET /articles/v04/?url=http://phys.org/news/2015-09-limits-lensless-imaging.html
     "uuid": 1423523452382345
 }
 ```
-to get an object containing the keywords related to a given url.
+to get an object containing the reference to the _Article object_ and the keywords related.
 In the JSON structure, high level properties:
 * `keywords`: the array of keywords related to the given *Article object*
 * `url`: the url of the the indexed resource
