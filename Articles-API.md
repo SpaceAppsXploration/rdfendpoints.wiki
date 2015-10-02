@@ -6,7 +6,7 @@ REST interface **version 0.4** to serve paged articles tweets and media. All the
 * returns a object containing articles (Web resources) paged in batch of 25 objects
 * url: http://hypermedia.projectchronos.eu/articles/v04/
 * parameter: `?url` > a url (resource) from which to retrieve the related keywords
-* parameter: `?bookmark` > a key to retrieve another batch of 25 objects
+* parameter: `?bookmark` > a key to retrieve a batch of 25 objects
 
 **Keywords Endpoint:**
 * returns a object containing keywords related to a given Web resource 
