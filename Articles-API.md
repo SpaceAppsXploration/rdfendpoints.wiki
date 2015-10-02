@@ -35,7 +35,7 @@ GET /articles/v04/
 ```
 In the JSON structure, high level properties:
 * `articles`: the array of the articles/tweets/media/links, each element is an *Article object*
-* `next`: the link to the next page of 25 articles
+* `next`: the link to the next page of 25 articles, containing the `?bookmark` parameter to the next page
 
 Properties of each *Article object* in the 'articles' array: 
 * `title`: title of the article
