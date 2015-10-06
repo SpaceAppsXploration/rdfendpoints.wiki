@@ -52,10 +52,10 @@ Properties of each *Article object* in the 'articles' array:
 * `type_of`: a string representing the type of the article: 
 ```
 articles > objects with 'type_of': 'feed'
-images > objects with 'type_of': 'media'
+images > children resources of one of another object: 'type_of': 'media'
+links > children resources of one of another object: 'type_of': 'link'
 tweets > objects with 'type_of': 'tweets'
 FB posts > objects with 'type_of': 'fb'
-links > children resources of one of the above: 'type_of': 'link' 
 ```
 The `next` property is the link to the next page (each page 25 articles).
 
