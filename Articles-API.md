@@ -20,12 +20,15 @@ GET /articles/v04/
 {
     "articles": [
     {
-    "title": "Pushing the limits of lensless imaging",
-    "url": "http://phys.org/news/2015-09-limits-lensless-imaging.html",
-    "abstract": "Using ultrafast beams of extreme ultraviolet light streaming at a 100,000 times a second, researchers from the Friedrich Schiller University Jena, Germany, have pushed the boundaries of a well-established imaging technique. Not only did they make the highest resolution images ever achieved with this method at a given wavelength, they also created images fast enough to be used in real time. Their new approach could be used to study everything from semiconductor chips to cancer cells.",
-    "keywords_url": "http://hypermedia.projectchronos.eu/articles/v04/?url=http://phys.org/news/2015-09-limits-lensless-imaging.html",
-    "stored": "2015-09-21T22:02:01",
-    "published": "2015-09-21T20:27:45"
+        "in_graph": false,
+        "uuid": 5372206297120768,
+        "title": "10 Years of Haumea",
+        "url": "http://www.universetoday.com/121759/10-years-of-haumea/",
+        "abstract": "Remember the neat tidy solar system of the 20th century? As a child of the 1970s, we remember orderly planets, with circular orbits punctuated by the occasional asteroid or comet. They say ignorance is bliss, and the modern astronomical age of discovery in the 21st century has since revealed a cosmic terra incognita in our [?]",
+        "keywords_url": "http://hypermedia.projectchronos.eu/articles/v04/?url=http://www.universetoday.com/121759/10-years-of-haumea/",
+        "stored": "2015-09-17T01:09:01",
+        "published": "2015-09-16T12:47:32",
+        "type_of": "feed"
     },
     ...
     ],
@@ -45,7 +48,15 @@ Properties of each *Article object* in the 'articles' array:
 * `stored`: string for date-time of storage, `ISO 8601` format
 * `published`: string for date-time of publishing `ISO 8601` format, else `null`
 * `uuid`: the id of the indexed resource
-
+* `in_graph`: a boolean stating if the object is present in the Graph API
+* `type_of`: a string representing the type of the article: 
+```
+articles > objects with 'type_of': 'feed'
+images > objects with 'type_of': 'media'
+tweets > objects with 'type_of': 'tweets'
+FB posts > objects with 'type_of': 'fb'
+links > children resources of one of the above: 'type_of': 'link' 
+```
 The `next` property is the link to the next page (each page 25 articles).
 
 #### Example of keywords related to an article
