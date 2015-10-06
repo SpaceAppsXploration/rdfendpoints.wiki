@@ -44,7 +44,7 @@ Properties of each *Article object* in the 'articles' array:
 * `title`: title of the article
 * `url`: url to the article
 * `abstract`: abstract (if present, else `""` void string)
-* `keywords_url`: url to the array of keywords connected to this *Article object*, `[]` if no keyword
+* `keywords_url`: url to the array of keywords connected to this *Article object*, responds `{ "keywords": [] }` if no keyword
 * `stored`: string for date-time of storage, `ISO 8601` format
 * `published`: string for date-time of publishing `ISO 8601` format, else `null`
 * `uuid`: the id of the indexed resource
