@@ -88,8 +88,8 @@ Properties of each *Keyword object* in the 'keywords' array:
 
 #### Notes 
 * entries with no abstract nor title are media or links
-* entries with an id (integer) as title are tweets, content of the tweet is in abstract
-* the rest are plain articles as in the example
+* entries with an id (integer) as title are tweets or FB posts, content of the message is in abstract. FB posts are `type_of`: `fb`.
+* the rest are plain articles as in the example above
 
 #### API Description: YAML file
 Swagger.io documentation (see [specs of Swagger](http://swagger.io/specification))
