@@ -51,11 +51,14 @@ Properties of each *Article object* in the 'articles' array:
 * `in_graph`: a boolean stating if the object is present in the Graph API
 * `type_of`: a string representing the type of the article: 
 ```
+possible choices: ['feed', 'tweet', 'media', 'link', 'pdf', 'paper', 'fb', 'movie']
 articles > objects with 'type_of': 'feed'
 tweets > objects with 'type_of': 'tweets'
 FB posts > objects with 'type_of': 'fb'
 images > children resources of another object: 'type_of': 'media'
 links > children resources of another object: 'type_of': 'link'
+youtube documentary > 'type_of': 'movie'
+PDF > 'type_of': 'pdf'
 ```
 The `next` property is the link to the next page (each page 25 articles).
 
