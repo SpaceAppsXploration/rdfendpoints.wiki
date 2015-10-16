@@ -1,9 +1,11 @@
-__Objective__: to serve partial graphs from the triple store in JSON-LD format.
+### Objective: 
+to serve partial graphs from the triple store in JSON-LD format.
 
-__Operations Required__: 
-A. query a node: web resource, keyword, entity using the SPARQL endpoint (`/sparql?query=`)
-B. return the node object and its neighbouring nodes
+### Operations Required:
+<u>_A._ query a node</u>: web resource, keyword, entity using the SPARQL endpoint (`/sparql?query=`)
 
-__URIs__:
+<u>_B._ return the node</u> object and its neighbouring nodes
+
+### URIs:
 * `endpoint/list`: a list of starting nodes
 * `endpoint/<id>`: A -> B
