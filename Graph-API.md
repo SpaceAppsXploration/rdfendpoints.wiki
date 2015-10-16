@@ -8,4 +8,4 @@ to serve partial graphs from the triple store in JSON-LD format.
 
 ### URIs:
 * `endpoint/list`: a list of starting nodes
-* `endpoint/<id>`: A -> B
+* `endpoint/<id>`: perform _A_ and _B_
